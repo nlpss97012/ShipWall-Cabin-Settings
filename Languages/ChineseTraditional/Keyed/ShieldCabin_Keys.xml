@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<SWSC_ModTitle>飛船倉室設置 (Ship Wall Enhanced)</SWSC_ModTitle>
+	<SWSC_MaxCount>最大飛船護盾倉數量: {0}</SWSC_MaxCount>
+	<SWSC_Radius>飛船護盾倉半徑: {0}</SWSC_Radius>
+	<SWSC_HitPoints>飛船護盾倉生命值: {0}</SWSC_HitPoints>
+	<SWSC_BatteryMax>蓄電池倉最大儲電量: {0} Wd</SWSC_BatteryMax>
+	<SWSC_FuelCapacity>飛船燃料倉最大容量: {0}</SWSC_FuelCapacity>
+	<SWSC_ApplyBtn>立即應用設置</SWSC_ApplyBtn>
+	<SWSC_AppliedMsg>已將新數值應用至飛船倉室！</SWSC_AppliedMsg>
+	<SWSC_ResetBtn>恢復預設值</SWSC_ResetBtn>
+	<SWSC_ResetMsg>已恢復為原版預設數值！</SWSC_ResetMsg>
+</LanguageData>

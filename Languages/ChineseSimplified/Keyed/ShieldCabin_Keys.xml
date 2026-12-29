@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<SWSC_ModTitle>飞船仓室设置 (Ship Wall Enhanced)</SWSC_ModTitle>
+	<SWSC_MaxCount>最大飞船护盾仓数量: {0}</SWSC_MaxCount>
+	<SWSC_Radius>飞船护盾仓半径: {0}</SWSC_Radius>
+	<SWSC_HitPoints>飞船护盾仓生命值: {0}</SWSC_HitPoints>
+	<SWSC_BatteryMax>蓄电池仓最大储电量: {0} Wd</SWSC_BatteryMax>
+	<SWSC_FuelCapacity>飞船燃料仓最大容量: {0}</SWSC_FuelCapacity>
+	<SWSC_ApplyBtn>立即应用设置</SWSC_ApplyBtn>
+	<SWSC_AppliedMsg>已将新数值应用至飞船仓室！</SWSC_AppliedMsg>
+	<SWSC_ResetBtn>恢复默认值</SWSC_ResetBtn>
+	<SWSC_ResetMsg>已恢复为原版默认数值！</SWSC_ResetMsg>
+</LanguageData>

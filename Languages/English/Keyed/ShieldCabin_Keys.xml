@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<SWSC_ModTitle>Ship Wall Cabin Settings</SWSC_ModTitle>
+	<SWSC_MaxCount>Max Shield Generator Cabins: {0}</SWSC_MaxCount>
+	<SWSC_Radius>Shield Generator Cabin Radius: {0}</SWSC_Radius>
+	<SWSC_HitPoints>Shield Generator Cabin Hit Points: {0}</SWSC_HitPoints>
+	<SWSC_BatteryMax>Wall Battery Cabin Max Energy: {0} Wd</SWSC_BatteryMax>
+	<SWSC_FuelCapacity>Fuel Tank Cabin Capacity: {0}</SWSC_FuelCapacity>
+	<SWSC_ApplyBtn>Apply Settings Now</SWSC_ApplyBtn>
+	<SWSC_AppliedMsg>New settings applied to Ship Wall Cabins!</SWSC_AppliedMsg>
+	<SWSC_ResetBtn>Reset to Defaults</SWSC_ResetBtn>
+	<SWSC_ResetMsg>Settings reset to default values!</SWSC_ResetMsg>
+</LanguageData>
